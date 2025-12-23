@@ -2,7 +2,7 @@ import { useMemo, useRef } from "react";
 import { Link } from "react-router-dom";
 import { ChevronLeftIcon, ChevronRightIcon } from "@heroicons/react/24/outline";
 import productsData from "../../data/dummydata_urunler.json";
-import ProductCard from "../product/ProductCard.jsx";
+import ProductCard from "../product/productCard.jsx";
 
 export default function Indirimdekiler() {
     const scrollerRef = useRef(null);

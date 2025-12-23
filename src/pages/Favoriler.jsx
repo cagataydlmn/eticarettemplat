@@ -2,7 +2,7 @@ import { useMemo } from "react";
 import { Link } from "react-router-dom";
 import { useSelector } from "react-redux";
 import productsData from "../data/dummydata_urunler.json";
-import ProductCard from "../components/product/ProductCard.jsx";
+import ProductCard from "../components/product/productCard.jsx";
 
 export default function Favoriler() {
     const ids = useSelector((s) => s.wishlist.ids);
