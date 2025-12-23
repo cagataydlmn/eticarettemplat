@@ -1,0 +1,144 @@
+[
+  {
+    "id": 2001,
+    "gorsel":"public/optimized_02C378DB-619E-4427-8B17-F651CA2F03BB_1_105_c.jpeg",
+    "name": "iPhone 15 Pro 256GB",
+    "slug": "iphone-15-pro-256gb",
+    "category_id": 2,
+    "brand": "Apple",
+    "price_try": 89999,
+    "discount_price_try": 85999,
+    "stock": 35,
+    "sku": "APL-IP15P-256",
+    "rating": 4.9,
+    "review_count": 2143,
+    "tags": ["iphone", "apple", "5g", "pro"],
+    "attributes": {
+      "ram": "8 GB",
+      "storage": "256 GB",
+      "camera": "48 MP",
+      "color": "Titanyum"
+    }
+  },
+  {
+    "id": 2002,
+    "gorsel":"public/optimized_C42EB389-FB14-4EBC-A0F8-A4EDF735985D_1_105_c.jpeg",
+    "name": "Xiaomi Redmi Note 13 128GB",
+    "slug": "xiaomi-redmi-note-13-128gb",
+    "category_id": 2,
+    "brand": "Xiaomi",
+    "price_try": 14999,
+    "discount_price_try": 12999,
+    "stock": 180,
+    "sku": "XMI-RN13-128",
+    "rating": 4.6,
+    "review_count": 982,
+    "tags": ["xiaomi", "android", "fiyat-performans"],
+    "attributes": {
+      "ram": "6 GB",
+      "storage": "128 GB",
+      "battery": "5000 mAh",
+      "color": "Mavi"
+    }
+  },
+  {
+    "id": 2003,
+    "gorsel":"public/optimized_781EEAED-7FB0-4A19-AC64-248BC691D9DD_1_102_o.jpeg",
+    "name": "LG 55\" 4K OLED TV",
+    "slug": "lg-55-4k-oled-tv",
+    "category_id": 4,
+    "brand": "LG",
+    "price_try": 64999,
+    "discount_price_try": 59999,
+    "stock": 12,
+    "sku": "LG-OLED-55",
+    "rating": 4.8,
+    "review_count": 431,
+    "tags": ["oled", "4k", "smart tv"],
+    "attributes": {
+      "screen": "55 inç",
+      "resolution": "4K",
+      "smart_tv": true
+    }
+  },
+  {
+    "id": 2004,
+    "gorsel":"public/optimized_C4AB6E92-F83C-415D-B192-349F9BABC6BD_1_102_o.jpeg",
+    "name": "Erkek Slim Fit Kot Pantolon",
+    "slug": "erkek-slim-fit-kot",
+    "category_id": 6,
+    "brand": "Mavi",
+    "price_try": 1299,
+    "discount_price_try": 999,
+    "stock": 260,
+    "sku": "MVI-KOT-SLIM-01",
+    "rating": 4.5,
+    "review_count": 624,
+    "tags": ["erkek", "kot", "slim"],
+    "attributes": {
+      "material": "Denim",
+      "sizes": ["30", "32", "34", "36"],
+      "color": "Lacivert"
+    }
+  },
+  {
+    "id": 2005,
+    "gorsel":"public/optimized_BBF528A6-913E-426F-B88C-86527CE58CB2_1_102_o.jpeg",
+    "name": "Kadın Oversize Triko Kazak",
+    "slug": "kadin-oversize-triko-kazak",
+    "category_id": 7,
+    "brand": "Zara",
+    "price_try": 1599,
+    "discount_price_try": 1299,
+    "stock": 190,
+    "sku": "ZRA-KZK-OVR",
+    "rating": 4.3,
+    "review_count": 312,
+    "tags": ["kadın", "kazak", "oversize"],
+    "attributes": {
+      "material": "Akrilik",
+      "sizes": ["S", "M", "L"],
+      "color": "Bej"
+    }
+  },
+  {
+    "id": 2006,
+    "gorsel":"public/optimized_99C81295-9DC1-47F5-96BB-A0999609B1B6_1_102_o.jpeg",
+    "name": "Tefal Titanium 28cm Tava",
+    "slug": "tefal-titanium-28cm-tava",
+    "category_id": 9,
+    "brand": "Tefal",
+    "price_try": 1899,
+    "discount_price_try": 1599,
+    "stock": 85,
+    "sku": "TFL-TAVA-28",
+    "rating": 4.7,
+    "review_count": 741,
+    "tags": ["tava", "mutfak", "tefal"],
+    "attributes": {
+      "diameter": "28 cm",
+      "material": "Titanium",
+      "dishwasher_safe": true
+    }
+  },
+  {
+    "id": 2007,
+    "gorsel":"public/optimized_4EAE3083-76F4-40AE-A319-53FB497459CF_1_102_o.jpeg",
+    "name": "La Roche-Posay Effaclar Jel 200ml",
+    "slug": "la-roche-posay-effaclar-jel",
+    "category_id": 10,
+    "brand": "La Roche-Posay",
+    "price_try": 699,
+    "discount_price_try": null,
+    "stock": 140,
+    "sku": "LRP-EFF-200",
+    "rating": 4.8,
+    "review_count": 1189,
+    "tags": ["kozmetik", "cilt-bakımı", "jel"],
+    "attributes": {
+      "skin_type": "Yağlı",
+      "volume": "200 ml",
+      "dermatologically_tested": true
+    }
+  }
+]

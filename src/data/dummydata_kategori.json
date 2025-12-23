@@ -1,0 +1,14 @@
+[
+  { "id": 1, "name": "Elektronik", "slug": "elektronik", "parent_id": null },
+  { "id": 2, "name": "Telefon & Aksesuar", "slug": "telefon-aksesuar", "parent_id": 1 },
+  { "id": 3, "name": "Bilgisayar", "slug": "bilgisayar", "parent_id": 1 },
+  { "id": 4, "name": "TV & Ses Sistemleri", "slug": "tv-ses", "parent_id": 1 },
+
+  { "id": 5, "name": "Giyim", "slug": "giyim", "parent_id": null },
+  { "id": 6, "name": "Erkek Giyim", "slug": "erkek-giyim", "parent_id": 5 },
+  { "id": 7, "name": "Kadın Giyim", "slug": "kadin-giyim", "parent_id": 5 },
+
+  { "id": 8, "name": "Ev & Yaşam", "slug": "ev-yasam", "parent_id": null },
+  { "id": 9, "name": "Mutfak", "slug": "mutfak", "parent_id": 8 },
+  { "id": 10, "name": "Kozmetik & Kişisel Bakım", "slug": "kozmetik", "parent_id": null }
+]
